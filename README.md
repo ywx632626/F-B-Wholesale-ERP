@@ -11,7 +11,7 @@
 
 ### 在线演示 Demo
 - 演示地址：http://47.114.110.146:9090/login?redirect=/index
-- 演示账号：`[只读演示账号]` / `[演示密码]`
+- 演示账号：`[18091840733]` / `[123456]`
 - 说明：演示账号为只读权限，页面数据均为虚构样例，不可修改或删除。
 
 ### 功能模块 Features
@@ -35,13 +35,13 @@
 ![商品管理 Products](screenshots/products.png)
 ![订单管理 Orders](screenshots/order.png)
 ![库存管理 Stock](screenshots/Stock-Movement.png)
-![销售管理 Stock](screenshots/Sales-Order.png.png)
+![销售管理 Stock](screenshots/Sales-Order.png)
 
 ### 获取源码 / 商务授权 Source Code & Licensing
 本项目完整源码未在本仓库公开。如需购买源码授权、二次开发或部署交付，请联系：
 
-- 邮箱 Email：`[你的邮箱]`
-- 微信 WeChat：邮件联系后提供 / provided after email contact
+- 邮箱 Email：`[markyang9527@outlook.com]`
+- 微信 WeChat：erp95271314
 
 授权方式：一次性买断 / 按项目授权，具体条款私聊沟通。
 Licensing: one-time buyout or per-project license; terms negotiated privately.
@@ -61,7 +61,7 @@ Copyright © 2026 `[你的名字 / 公司名]`
 
 ### Live Demo
 - Demo URL: http://47.114.110.146:9090/login?redirect=/index
-- Demo account: `[read-only demo account]` / `[demo password]`
+- Demo account: `[18091840733]` / `[123456]
 - Note: the demo account is read-only; all data is fictitious sample data and cannot be modified or deleted.
 
 ### Features
@@ -83,7 +83,7 @@ Copyright © 2026 `[你的名字 / 公司名]`
 ![Login](screenshots/login.png)
 ![Dashboard](screenshots/home.png)
 ![Products](screenshots/products.png)
-![Orders](screenshots/orders.png)
+![Orders](screenshots/order.png)
 ![Stock](screenshots/Sales-Order.png)
 
 ### Source Code & Licensing
