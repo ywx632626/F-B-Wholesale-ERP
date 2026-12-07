@@ -47,7 +47,7 @@
 Licensing: one-time buyout or per-project license; terms negotiated privately.
 
 ### 版权声明 Copyright
-Copyright © 2026 `[你的名字 / 公司名]`
+Copyright © 2026 
 
 - 未经书面授权，禁止复制、转售、公开传播本项目的源码、界面设计与文档。
 - 演示数据均为虚构，不代表任何真实商户或交易。
@@ -95,7 +95,7 @@ The full source code is not published in this repository. To purchase a source l
 Licensing: one-time buyout or per-project license; terms negotiated privately.
 
 ### Disclaimer & Copyright
-Copyright © 2026 `[your name / company]`
+Copyright © 2026 
 
 - Unauthorized copying, resale, or public redistribution of the source code, UI design, and documentation is prohibited.
 - All demo data is fictitious and does not represent any real business or transaction.
