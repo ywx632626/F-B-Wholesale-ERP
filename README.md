@@ -10,8 +10,8 @@
 > 面向食品、酒水批发行业的一体化进销存管理系统，覆盖商品档案、采购、销售订单、库存往来与视频素材管理。
 
 ### 在线演示 Demo
-- 演示地址：http://47.114.110.146:9090/login?redirect=/index
-- 演示账号：`[18091840733]` / `[123456]`
+- 演示地址：有意向的人私聊后你再单独给地址和只读账号
+- 演示账号：有意向的人私聊后你再单独给地址和只读账号
 - 说明：演示账号为只读权限，页面数据均为虚构样例，不可修改或删除。
 
 ### 功能模块 Features
@@ -60,8 +60,8 @@ Copyright © 2026 `[你的名字 / 公司名]`
 > An integrated inventory and sales management system for the food and beverage wholesale industry, covering product catalog, purchasing, sales orders, inventory reconciliation and media management.
 
 ### Live Demo
-- Demo URL: http://47.114.110.146:9090/login?redirect=/index
-- Demo account: `[18091840733]` / `[123456]
+- Demo URL: For those interested, please send me a private message, and then I will provide you with the address and read-only account separately
+- Demo account: For those interested, please send me a private message, and then I will provide you with the address and read-only account separately
 - Note: the demo account is read-only; all data is fictitious sample data and cannot be modified or deleted.
 
 ### Features
