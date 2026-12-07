@@ -32,8 +32,8 @@
 ### 界面截图 Screenshots
 ![登录页 Login](screenshots/login.png)
 ![工作台 Dashboard](screenshots/home.png)
-![商品管理 Products](screenshots/product.png)
-![订单管理 Orders](screenshots/orders.png)
+![商品管理 Products](screenshots/products.png)
+![订单管理 Orders](screenshots/order.png)
 ![库存管理 Stock](screenshots/Stock-Movement.png)
 ![销售管理 Stock](screenshots/Sales-Order.png.png)
 
