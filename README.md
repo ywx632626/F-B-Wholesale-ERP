@@ -34,7 +34,7 @@
 ![工作台 Dashboard](screenshots/home.png)
 ![商品管理 Products](screenshots/product.png)
 ![订单管理 Orders](screenshots/orders.png)
-![库存管理 Stock](screenshots/Stock Movement.png)
+![库存管理 Stock](screenshots/Stock-Movement.png)
 ![销售管理 Stock](screenshots/Sales-Order.png.png)
 
 ### 获取源码 / 商务授权 Source Code & Licensing
@@ -80,11 +80,11 @@ Copyright © 2026 `[你的名字 / 公司名]`
 - Database: MySQL · Redis
 
 ### Screenshots
-![Login](screenshots/01-login.png)
-![Dashboard](screenshots/02-home.png)
-![Products](screenshots/03-products.png)
-![Orders](screenshots/04-orders.png)
-![Stock](screenshots/05-stock.png)
+![Login](screenshots/login.png)
+![Dashboard](screenshots/home.png)
+![Products](screenshots/products.png)
+![Orders](screenshots/orders.png)
+![Stock](screenshots/Sales-Order.png)
 
 ### Source Code & Licensing
 The full source code is not published in this repository. To purchase a source license, request custom development, or arrange deployment, please contact:
