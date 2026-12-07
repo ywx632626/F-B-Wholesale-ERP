@@ -89,8 +89,8 @@ Copyright © 2026
 ### Source Code & Licensing
 The full source code is not published in this repository. To purchase a source license, request custom development, or arrange deployment, please contact:
 
-- Email: `[your email]`
-- WeChat: provided after email contact
+- Email: `[markyang9527@outlook.com]`
+- WeChat: erp95271314
 
 Licensing: one-time buyout or per-project license; terms negotiated privately.
 
