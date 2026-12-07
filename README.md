@@ -30,11 +30,12 @@
 - 数据库 Database：MySQL · Redis
 
 ### 界面截图 Screenshots
-![登录页 Login](screenshots/01-login.png)
-![工作台 Dashboard](home.png)
-![商品管理 Products](screenshots/03-products.png)
-![订单管理 Orders](screenshots/04-orders.png)
-![库存管理 Stock](screenshots/05-stock.png)
+![登录页 Login](screenshots/login.png)
+![工作台 Dashboard](screenshots/home.png)
+![商品管理 Products](screenshots/product.png)
+![订单管理 Orders](screenshots/orders.png)
+![库存管理 Stock](screenshots/Stock Movement.png)
+![销售管理 Stock](screenshots/Sales-Order.png.png)
 
 ### 获取源码 / 商务授权 Source Code & Licensing
 本项目完整源码未在本仓库公开。如需购买源码授权、二次开发或部署交付，请联系：
